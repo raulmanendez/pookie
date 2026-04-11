@@ -202,7 +202,7 @@
   <!-- SAD SCREEN -->
   <div id="sad-screen">
     <div class="jeff-container">
-      <!-- Sad Jeff states via emoji art (no external images needed) -->
+      <!-- Sad Raul states via emoji art (no external images needed) -->
       <div class="jeff-img active" id="jeff-0" style="background:#ffe0ea; display:flex; align-items:center; justify-content:center; font-size:6rem;">🐻</div>
       <div class="jeff-img" id="jeff-1" style="background:#ffd0e0; display:flex; align-items:center; justify-content:center; font-size:5.5rem;">😢</div>
       <div class="jeff-img" id="jeff-2" style="background:#ffb8ce; display:flex; align-items:center; justify-content:center; font-size:5.5rem;">😭</div>
@@ -213,7 +213,7 @@
 
     <h1 id="main-title">Will you be my Valentine? 💝</h1>
 
-    <p class="subtitle" id="subtitle-text">Jeff is waiting for your answer... 🐾</p>
+    <p class="subtitle" id="subtitle-text">Raul is waiting for your answer... 🐾</p>
 
     <div class="emoji-bar" id="emoji-bar">💕</div>
 
@@ -228,7 +228,7 @@
     <div class="big-heart">💘</div>
     <div id="win-jeff" style="background:#ffe0ea; width:220px; height:220px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:7rem; box-shadow: 0 4px 32px rgba(255,61,107,0.35); animation: popIn 0.6s cubic-bezier(.36,1.56,.64,1) forwards;">🥰</div>
     <div id="win-title">YAY! She said YES! 🎉</div>
-    <p id="win-sub">Jeff is SO happy! You've made us both the luckiest! 💖</p>
+    <p id="win-sub">Raul is SO happy! You've made us both the luckiest! 💖</p>
     <div style="font-size:2rem; animation: fadeUp 0.6s 0.5s both; opacity:0;">🎊🎉🥳🎊🎉</div>
   </div>
 
@@ -282,7 +282,7 @@
   function sayNo() {
     noCount = Math.min(noCount + 1, 6);
 
-    // Update Jeff image
+    // Update Raul image
     jeffIds.forEach(id => document.getElementById(id).classList.remove('active'));
     const jeffIdx = Math.min(noCount, jeffIds.length - 1);
     document.getElementById(jeffIds[jeffIdx]).classList.add('active');
